@@ -1,0 +1,27 @@
+{
+  "cartas": [
+    {
+      "id": 1,
+      "nombre": "starligth glimmer",
+      "tipo": "magico",
+      "estrellas": 2,
+      "ataque": 3,
+      "defensa": 2,
+      "imagen": "starligth glimmer.png",
+      "texto": "Una criatura básica pero confiable",
+      "rareza": "rara"
+    },
+    {
+      "id": 2,
+      "nombre": "hitler", 
+      "tipo": "asesino",
+      "estrellas": 2,
+      "ataque": 4,
+      "defensa": 1,
+      "imagen": "hitler.png",
+      "texto": "corre del humo",
+      "rareza": "rara",
+    },
+    
+  ]
+}

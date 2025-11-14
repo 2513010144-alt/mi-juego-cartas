@@ -7,7 +7,7 @@
       "estrellas": 2,
       "ataque": 3,
       "defensa": 2,
-      "imagen": "starligth glimmer.png",
+      "imagen": "images/starlight glimmer.png",
       "texto": "Una criatura básica pero confiable",
       "rareza": "rara"
     },
@@ -18,10 +18,11 @@
       "estrellas": 2,
       "ataque": 4,
       "defensa": 1,
-      "imagen": "hitler.png",
+      "imagen": "images/hitler.png",
       "texto": "corre del humo",
       "rareza": "rara",
     },
     
   ]
+
 }

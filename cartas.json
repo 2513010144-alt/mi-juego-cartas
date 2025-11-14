@@ -2,8 +2,8 @@
   "cartas": [
     {
       "id": 1,
-      "nombre": "starligth glimmer",
-      "tipo": "magico",
+      "nombre": "STARLIGHT GLIMMER",
+      "tipo": "mágico",
       "estrellas": 2,
       "ataque": 3,
       "defensa": 2,
@@ -13,16 +13,14 @@
     },
     {
       "id": 2,
-      "nombre": "hitler", 
-      "tipo": "asesino",
+      "nombre": "HITLER",
+      "tipo": "asesino", 
       "estrellas": 2,
       "ataque": 4,
       "defensa": 1,
       "imagen": "images/hitler.png",
       "texto": "corre del humo",
-      "rareza": "rara",
-    },
-    
+      "rareza": "rara"
+    }
   ]
-
 }
